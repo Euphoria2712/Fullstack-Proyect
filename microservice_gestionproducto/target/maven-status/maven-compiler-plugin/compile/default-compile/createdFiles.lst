@@ -1,0 +1,9 @@
+com\example\microservice_gestionproducto\config\corsConfig.class
+com\example\microservice_gestionproducto\service\productoService.class
+com\example\microservice_gestionproducto\security\securityConfig.class
+com\example\microservice_gestionproducto\model\producto.class
+com\example\microservice_gestionproducto\controller\productoController.class
+com\example\microservice_gestionproducto\MicroserviceGestionproductoApplication.class
+com\example\microservice_gestionproducto\security\JwtFilter.class
+com\example\microservice_gestionproducto\security\JwtUtil.class
+com\example\microservice_gestionproducto\repository\productoRepository.class
